@@ -8,14 +8,14 @@
   "results": [
     {
       "attempts": 1,
-      "bytes": 250659,
+      "bytes": 250620,
       "entity_id": "SC0376",
       "entity_name": "Town of Moncks Corner",
       "final_url": "https://monckscornersc.gov/business/current-bids-projects",
       "listing_type": "html list",
       "outcome": "loads",
       "robots": "robots.txt allows",
-      "seconds": 0.11,
+      "seconds": 0.05,
       "server": "cloudflare",
       "status": 200,
       "url": "https://monckscornersc.gov/business/current-bids-projects"
@@ -29,21 +29,21 @@
       "listing_type": "html list",
       "outcome": "loads",
       "robots": "robots.txt allows",
-      "seconds": 0.07,
+      "seconds": 0.04,
       "server": "LiteSpeed",
       "status": 200,
       "url": "https://ncsd.sc.gov/current-bid-opportunities/"
     },
     {
       "attempts": 1,
-      "bytes": 71739,
+      "bytes": 71738,
       "entity_id": "SC0334",
       "entity_name": "Town of James Island",
       "final_url": "https://www.jamesislandsc.us/current-bids",
       "listing_type": "html list",
       "outcome": "loads",
       "robots": "robots.txt allows",
-      "seconds": 0.16,
+      "seconds": 0.08,
       "server": "nginx",
       "status": 200,
       "url": "https://www.jamesislandsc.us/current-bids"
@@ -57,7 +57,7 @@
       "listing_type": "html list",
       "outcome": "loads",
       "robots": "robots.txt status 404; treated as allowed",
-      "seconds": 0.12,
+      "seconds": 0.08,
       "server": "",
       "status": 200,
       "url": "https://www.cheraw.com/government/business_opportunities.php"
@@ -71,7 +71,7 @@
       "listing_type": "html list",
       "outcome": "loads",
       "robots": "robots.txt allows",
-      "seconds": 0.45,
+      "seconds": 0.11,
       "server": "",
       "status": 200,
       "url": "https://www.ccprc.com/bids/"
@@ -85,7 +85,7 @@
       "listing_type": "html list",
       "outcome": "loads",
       "robots": "robots.txt status 404; treated as allowed",
-      "seconds": 0.07,
+      "seconds": 0.15,
       "server": "",
       "status": 200,
       "url": "https://www.townofpatrick.com/government/invitations_to_bid.php"
@@ -99,7 +99,7 @@
       "listing_type": "html list",
       "outcome": "loads",
       "robots": "robots.txt status 404; treated as allowed",
-      "seconds": 0.03,
+      "seconds": 0.07,
       "server": "",
       "status": 200,
       "url": "https://www.cityofgreenwoodsc.com/departments/procurement/current_projects_new.php"
@@ -113,7 +113,7 @@
       "listing_type": "html list",
       "outcome": "turned away (challenge page)",
       "robots": "robots.txt allows",
-      "seconds": 0.01,
+      "seconds": 0.02,
       "server": "cloudflare",
       "status": 403,
       "url": "https://www.townofravenel.gov/rfps"
@@ -127,7 +127,7 @@
       "listing_type": "html list",
       "outcome": "loads",
       "robots": "robots.txt allows",
-      "seconds": 0.33,
+      "seconds": 0.32,
       "server": "",
       "status": 200,
       "url": "https://www.townofandrews.sc.gov/page/view-current-bidrfqrfp"
@@ -155,7 +155,7 @@
       "listing_type": "pdf links",
       "outcome": "loads",
       "robots": "robots.txt allows",
-      "seconds": 0.22,
+      "seconds": 0.08,
       "server": "cloudflare",
       "status": 200,
       "url": "https://www.goosecreeksc.gov/government/vendor-solicitations"
@@ -169,7 +169,7 @@
       "listing_type": "pdf links",
       "outcome": "loads",
       "robots": "robots.txt status 404; treated as allowed",
-      "seconds": 0.05,
+      "seconds": 0.04,
       "server": "",
       "status": 200,
       "url": "https://www.mccormickcountysc.org/how_do_i/rfp_rfq_request.php"
@@ -183,7 +183,7 @@
       "listing_type": "pdf links",
       "outcome": "loads",
       "robots": "robots.txt allows",
-      "seconds": 0.16,
+      "seconds": 0.08,
       "server": "nginx",
       "status": 200,
       "url": "https://www.bambergcounty.sc.gov/projects-and-bids"
@@ -197,7 +197,7 @@
       "listing_type": "pdf links",
       "outcome": "loads",
       "robots": "robots.txt status 404; treated as allowed",
-      "seconds": 0.02,
+      "seconds": 0.04,
       "server": "",
       "status": 200,
       "url": "https://www.townofatlanticbeachsc.com/page/Request%20for%20Proposal"
@@ -211,7 +211,7 @@
       "listing_type": "pdf links",
       "outcome": "loads",
       "robots": "robots.txt allows",
-      "seconds": 0.23,
+      "seconds": 0.11,
       "server": "cloudflare",
       "status": 200,
       "url": "https://www.cityofchesnee.org/bids"
@@ -225,7 +225,7 @@
       "listing_type": "news posts",
       "outcome": "loads",
       "robots": "robots.txt allows",
-      "seconds": 0.32,
+      "seconds": 0.36,
       "server": "cloudflare",
       "status": 200,
       "url": "https://www.simpsonville.com/rfps/"
@@ -250,7 +250,7 @@
       "listing_type": "iframe or embedded portal",
       "outcome": "loads",
       "robots": "robots.txt allows",
-      "seconds": 0.43,
+      "seconds": 0.36,
       "server": "",
       "status": 200,
       "url": "https://www.spart5.net/page/procurement-services"
@@ -264,7 +264,7 @@
       "listing_type": "iframe or embedded portal",
       "outcome": "not found",
       "robots": "robots.txt allows",
-      "seconds": 0.2,
+      "seconds": 0.24,
       "server": "",
       "status": 404,
       "url": "https://www.cherokee1.org/page/solicitations"
@@ -278,14 +278,14 @@
       "listing_type": "iframe or embedded portal",
       "outcome": "loads",
       "robots": "robots.txt status 404; treated as allowed",
-      "seconds": 0.04,
+      "seconds": 0.11,
       "server": "",
       "status": 200,
       "url": "https://www.cityofdillonsc.gov/RFPsolicitations"
     }
   ],
-  "run_at": "2026-11-29T12:28:42+00:00",
-  "run_date_et": "2026-11-29",
+  "run_at": "2026-11-30T14:19:25+00:00",
+  "run_date_et": "2026-11-30",
   "sample_size": 20,
   "user_agent": "GovBidEngine/0.1 (public government bid collector; +https://github.com/dhen2012/gov-bid-engine)"
 }

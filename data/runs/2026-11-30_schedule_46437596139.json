@@ -1,0 +1,18 @@
+{
+  "collectors": [],
+  "end": "2026-11-30T14:19:25+00:00",
+  "reach_test": {
+    "counts": {
+      "error": 1,
+      "loads": 17,
+      "not found": 1,
+      "turned away (challenge page)": 1
+    },
+    "result": "ok"
+  },
+  "result": "ok",
+  "run_date_et": "2026-11-30",
+  "run_id": "46437596139",
+  "start": "2026-11-30T14:19:11+00:00",
+  "trigger": "schedule"
+}
