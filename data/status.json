@@ -1,19 +1,19 @@
 {
-  "built_at": "2026-12-01T21:54:45+00:00",
+  "built_at": "2026-12-03T03:01:32+00:00",
   "last_run": {
-    "end": "2026-12-01T21:54:45+00:00",
+    "end": "2026-12-03T03:01:32+00:00",
     "result": "ok",
-    "run_id": "46753988830",
-    "start": "2026-12-01T21:54:29+00:00",
+    "run_id": "47024328699",
+    "start": "2026-12-03T03:01:18+00:00",
     "trigger": "schedule"
   },
   "new_today": 0,
   "reach_test": {
     "counts": {
       "error": 1,
-      "loads": 17,
+      "loads": 16,
       "not found": 1,
-      "turned away (challenge page)": 1
+      "turned away (challenge page)": 2
     },
     "results": [
       {
@@ -47,8 +47,8 @@
       {
         "entity_name": "Charleston County Park and Recreation Commission",
         "listing_type": "html list",
-        "outcome": "loads",
-        "status": 200,
+        "outcome": "turned away (challenge page)",
+        "status": 403,
         "url": "https://www.ccprc.com/bids/"
       },
       {
@@ -90,7 +90,7 @@
         "entity_name": "City of Goose Creek",
         "listing_type": "pdf links",
         "outcome": "loads",
-        "status": 200,
+        "status": 202,
         "url": "https://www.goosecreeksc.gov/government/vendor-solicitations"
       },
       {
@@ -157,7 +157,7 @@
         "url": "https://www.cityofdillonsc.gov/RFPsolicitations"
       }
     ],
-    "run_at": "2026-12-01T21:54:44+00:00"
+    "run_at": "2026-12-03T03:01:32+00:00"
   },
   "sources": [
     {
