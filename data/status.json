@@ -1,10 +1,10 @@
 {
-  "built_at": "2026-12-11T20:02:13+00:00",
+  "built_at": "2026-12-12T18:52:13+00:00",
   "last_run": {
-    "end": "2026-12-11T20:02:13+00:00",
+    "end": "2026-12-12T18:52:13+00:00",
     "result": "ok",
-    "run_id": "48864448784",
-    "start": "2026-12-11T20:01:56+00:00",
+    "run_id": "49012564007",
+    "start": "2026-12-12T18:51:57+00:00",
     "trigger": "schedule"
   },
   "new_today": 0,
@@ -90,7 +90,7 @@
         "entity_name": "City of Goose Creek",
         "listing_type": "pdf links",
         "outcome": "loads",
-        "status": 200,
+        "status": 202,
         "url": "https://www.goosecreeksc.gov/government/vendor-solicitations"
       },
       {
@@ -157,7 +157,7 @@
         "url": "https://www.cityofdillonsc.gov/RFPsolicitations"
       }
     ],
-    "run_at": "2026-12-11T20:02:13+00:00"
+    "run_at": "2026-12-12T18:52:13+00:00"
   },
   "sources": [
     {
